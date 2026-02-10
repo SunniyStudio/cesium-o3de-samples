@@ -1,6 +1,8 @@
 
 #pragma once
 
+#include <cesium-o3de-samples/cesium-o3de-samplesTypeIds.h>
+
 #include <AzCore/EBus/EBus.h>
 #include <AzCore/Interface/Interface.h>
 
@@ -9,7 +11,7 @@ namespace cesium_o3de_samples
     class cesium_o3de_samplesRequests
     {
     public:
-        AZ_RTTI(cesium_o3de_samplesRequests, "{748b472b-fd71-4578-980e-0a9cd9912862}");
+        AZ_RTTI(cesium_o3de_samplesRequests, cesium_o3de_samplesRequestsTypeId);
         virtual ~cesium_o3de_samplesRequests() = default;
         // Put your public methods here
     };

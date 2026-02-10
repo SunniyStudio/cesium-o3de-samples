@@ -5,14 +5,16 @@
 #include "AdjustSkyOrientationComponent.h"
 #include "cesium-o3de-samplesSystemComponent.h"
 
+#include <cesium-o3de-samples/cesium-o3de-samplesTypeIds.h>
+
 namespace cesium_o3de_samples
 {
     class cesium_o3de_samplesModule
         : public AZ::Module
     {
     public:
-        AZ_RTTI(cesium_o3de_samplesModule, "{51dc7162-5e33-41e8-b4cf-7d4c0883d7ad}", AZ::Module);
-        AZ_CLASS_ALLOCATOR(cesium_o3de_samplesModule, AZ::SystemAllocator, 0);
+        AZ_RTTI(cesium_o3de_samplesModule, cesium_o3de_samplesModuleTypeId, AZ::Module);
+        AZ_CLASS_ALLOCATOR(cesium_o3de_samplesModule, AZ::SystemAllocator);
 
         cesium_o3de_samplesModule()
             : AZ::Module()
@@ -36,4 +38,8 @@ namespace cesium_o3de_samples
     };
 }// namespace cesium_o3de_samples
 
+#if defined(O3DE_GEM_NAME)
+AZ_DECLARE_MODULE_CLASS(AZ_JOIN(Gem_, O3DE_GEM_NAME), cesium_o3de_samples::cesium_o3de_samplesModule)
+#else
 AZ_DECLARE_MODULE_CLASS(Gem_cesium_o3de_samples, cesium_o3de_samples::cesium_o3de_samplesModule)
+#endif

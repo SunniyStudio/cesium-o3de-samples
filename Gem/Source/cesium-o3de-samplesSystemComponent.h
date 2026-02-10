@@ -12,7 +12,7 @@ namespace cesium_o3de_samples
         , protected cesium_o3de_samplesRequestBus::Handler
     {
     public:
-        AZ_COMPONENT(cesium_o3de_samplesSystemComponent, "{14637e5f-64d1-45b4-a196-ab33411bcef2}");
+        AZ_COMPONENT_DECL(cesium_o3de_samplesSystemComponent);
 
         static void Reflect(AZ::ReflectContext* context);
 
